@@ -3,7 +3,7 @@
  "package": "floret",
  "version": "1.0.0",
  "title": "مكتبة floret للغة APL",
- "description": "مكتبة floret للغة APL. كلمات عربية للغة APL تلف حزمة floret.",
+ "description": "تدريب تضمينات نصية سريعة بأسماء عربية: التدريب المُشرَف وغير المُشرَف وقراءة الوسائط.",
  "entry": "floret_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
